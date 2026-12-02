@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.furagu94.guidedbullet.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "guidedbullet.refmap.json",
+  "mixins": [
+    "EntityKineticBulletMixin",
+    "ModernKineticGunScriptAPIMixin"
+  ],
+  "client": [
+    "LocalPlayerShootMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
